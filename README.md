@@ -1,26 +1,20 @@
-# AjoSave 💰
+# AjoSave - Frontend
 
-**Save Together. Grow Together.**
+Part of AjoSave Org. Private Project.
 
-AjoSave na modern digital Ajo / Thrift / Esusu app.
-Na for friends, family, traders, and communities wey wan save together and collect payout in rotation — without wahala.
+## What this repo does
+This is the AjoSave App that users see and touch.
+It holds the Login/Signup, Create & Join Ajo Group, Contribute Money, Wallet, and Payout screens.
+It is built with Flutter, so one code will work for Android, iOS and PC.
 
-### Our Products
-- **AjoSave App** - Android, iOS & PC
-- **Secure Contributions** - Daily, Weekly, Monthly
-- **Automatic Rotation Payout** - No cheating, everybody go collect
-- **Wallet & Payments** - Paystack / Flutterwave
+## How to run it
+1. Install Flutter
+2. Run `flutter pub get`
+3. Run `flutter run` to start the app
+4. For PC, run `flutter run -d windows` or `flutter run -d macos`
 
-### Our Repos
-1. `ajosave-frontend` - App UI (Flutter)
-2. `ajosave-backend` - API, Groups, Wallet, Admin
-3. `ajosave-contracts` - Smart Contracts (Solidity)
+## Tech
+Flutter
 
-### Status
-🚧 In Development - V1 for Commercial Launch
-🔒 Private Project - All Rights Reserved
-
-### Founder
-Built by AjoSave Team, Nigeria.
-
-> Save Together. Grow Together.
+## Status
+V1 In Development
